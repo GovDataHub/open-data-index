@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-16T18:58:13.932262+00:00",
+  "generated_at": "2026-12-21T15:51:27.734381+00:00",
   "source": "GovDataHub pipeline (data.gov US, data.gov.uk, Socrata US/EU, Zenodo, Hugging Face, EIA, FRED, national CKAN portals: Canada, Australia, Argentina, Mexico; Wikidata/OpenAlex reference)",
-  "datasets_cleared": 6854,
-  "datasets_excluded_unlicensed": 3392,
+  "datasets_cleared": 7097,
+  "datasets_excluded_unlicensed": 3431,
   "buckets": {
-    "climate-energy": 2830,
-    "economy-small-business": 1524,
-    "general": 2500
+    "climate-energy": 2995,
+    "economy-small-business": 1552,
+    "general": 2550
   },
   "license_policy": "Only allowlisted licenses are exported: us-public-domain, public-domain, cc0, cc-by, ogl, ogl-3.0, and the Open Government Licence \u2013 Canada family (federal + provincial). See LICENSES.md for attribution requirements."
 }
