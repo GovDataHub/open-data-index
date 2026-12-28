@@ -16,13 +16,13 @@ New datasets land regularly. Get the notable ones in your inbox instead of check
 
 ## What's here
 
-**7,097 license-cleared datasets**, one row per dataset, in both CSV and JSON.
+**7,485 license-cleared datasets**, one row per dataset, in both CSV and JSON.
 
 | File | Datasets | Covers |
 |---|---|---|
-| `climate-energy.csv` / `.json` | 2,995 | Climate, energy, emissions, weather |
-| `economy-small-business.csv` / `.json` | 1,552 | Economy, business, employment, trade |
-| `general.csv` / `.json` | 2,550 | Harvested datasets outside the two verticals |
+| `climate-energy.csv` / `.json` | 3,256 | Climate, energy, emissions, weather |
+| `economy-small-business.csv` / `.json` | 1,600 | Economy, business, employment, trade |
+| `general.csv` / `.json` | 2,629 | Harvested datasets outside the two verticals |
 | `LICENSES.md` | — | License & attribution register — read before republishing |
 | `export-manifest.json` | — | Generation metadata and counts |
 
@@ -30,9 +30,9 @@ New datasets land regularly. Get the notable ones in your inbox instead of check
 
 The catalogs are also mirrored as Hugging Face datasets, with tabular preview and Hub search:
 
-- [GovDataHub/climate-energy-open-datasets](https://huggingface.co/datasets/GovDataHub/climate-energy-open-datasets) — 2,995 datasets
-- [GovDataHub/economy-small-business-open-datasets](https://huggingface.co/datasets/GovDataHub/economy-small-business-open-datasets) — 1,552 datasets
-- [GovDataHub/general-open-datasets](https://huggingface.co/datasets/GovDataHub/general-open-datasets) — 2,550 datasets
+- [GovDataHub/climate-energy-open-datasets](https://huggingface.co/datasets/GovDataHub/climate-energy-open-datasets) — 3,256 datasets
+- [GovDataHub/economy-small-business-open-datasets](https://huggingface.co/datasets/GovDataHub/economy-small-business-open-datasets) — 1,600 datasets
+- [GovDataHub/general-open-datasets](https://huggingface.co/datasets/GovDataHub/general-open-datasets) — 2,629 datasets
 
 ## Quick start
 
@@ -105,7 +105,7 @@ Details and pilot terms: [govdatahub.com](https://govdatahub.com)
 
 ## Freshness
 
-This export was generated **2026-12-21**. The pipeline re-polls its sources daily and audits resource links on a rotating sample; the catalogs on GitHub update with each automatic weekly release. Each row carries `last_seen_at` so you can check how fresh any entry is.
+This export was generated **2026-12-28**. The pipeline re-polls its sources daily and audits resource links on a rotating sample; the catalogs on GitHub update with each automatic weekly release. Each row carries `last_seen_at` so you can check how fresh any entry is.
 
 ## Columns
 
